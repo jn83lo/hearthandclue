@@ -1,40 +1,4 @@
 {
- "333": {
-  "date": "2026-11-29",
-  "image": "/pins/333.png",
-  "note": "Treasures live second lives",
-  "subject": "Collecting",
-  "title": "The Auction Block",
-  "url": null,
-  "words": [
-   "TREASURES",
-   "ANTIQUES",
-   "VINTAGE",
-   "COLLECT",
-   "FINDS",
-   "VALUE",
-   "RARE",
-   "PRECIOUS"
-  ]
- },
- "334": {
-  "date": "2026-11-30",
-  "image": "/pins/334.png",
-  "note": "Every day is January 1st if you need it to be",
-  "subject": "New Year",
-  "title": "Resolutions",
-  "url": null,
-  "words": [
-   "PROMISE",
-   "CHANGE",
-   "FUTURE",
-   "DREAMS",
-   "GOALS",
-   "BEGIN",
-   "NEW",
-   "START"
-  ]
- },
  "335": {
   "date": "2026-12-01",
   "image": "/pins/335.png",
@@ -537,6 +501,42 @@
    "JOURNEY",
    "ROAD",
    "MEMORY"
+  ]
+ },
+ "363": {
+  "date": "2026-12-29",
+  "image": "/pins/363.png",
+  "note": "Word by word, across the distance",
+  "subject": "Correspondence",
+  "title": "Letters in the Blue Envelope",
+  "url": null,
+  "words": [
+   "LETTER",
+   "MAIL",
+   "ENVELOPE",
+   "STAMPS",
+   "DISTANT",
+   "WORDS",
+   "HEART",
+   "WAITING"
+  ]
+ },
+ "364": {
+  "date": "2026-12-30",
+  "image": "/pins/364.png",
+  "note": "Line up the shot; the grass is perfect today",
+  "subject": "Golf",
+  "title": "The Fairway",
+  "url": "https://etsy.com/listing/4555025178",
+  "words": [
+   "FAIRWAY",
+   "PUTT",
+   "GOLF",
+   "GREEN",
+   "COURSE",
+   "DRIVE",
+   "BIRDIE",
+   "SWING"
   ]
  }
 }
