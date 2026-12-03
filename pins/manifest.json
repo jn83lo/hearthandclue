@@ -1,22 +1,4 @@
 {
- "336": {
-  "date": "2026-12-02",
-  "image": "/pins/336.png",
-  "note": "Quiet before the thaw",
-  "subject": "Winter",
-  "title": "The Frost Holds",
-  "url": null,
-  "words": [
-   "SNOW",
-   "FROST",
-   "COLD",
-   "SILENT",
-   "ICY",
-   "FROZEN",
-   "PEACE",
-   "REST"
-  ]
- },
  "337": {
   "date": "2026-12-03",
   "image": "/pins/337.png",
@@ -537,6 +519,24 @@
    "SQUARES",
    "COLORS",
    "DESIGN"
+  ]
+ },
+ "366": {
+  "date": "2027-01-01",
+  "image": "/pins/366.png",
+  "note": "Wood speaks if you listen",
+  "subject": "Woodworking",
+  "title": "Sawdust and Light",
+  "url": "https://etsy.com/listing/4554679490",
+  "words": [
+   "HAMMER",
+   "WOOD",
+   "CHISEL",
+   "CRAFT",
+   "GRAIN",
+   "JOINTS",
+   "BUILD",
+   "FINISH"
   ]
  }
 }
