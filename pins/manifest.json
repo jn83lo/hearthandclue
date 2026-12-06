@@ -1,22 +1,4 @@
 {
- "339": {
-  "date": "2026-12-05",
-  "image": "/pins/339.png",
-  "note": "Word by word, across the distance",
-  "subject": "Correspondence",
-  "title": "Letters in the Blue Envelope",
-  "url": null,
-  "words": [
-   "LETTER",
-   "MAIL",
-   "ENVELOPE",
-   "STAMPS",
-   "DISTANT",
-   "WORDS",
-   "HEART",
-   "WAITING"
-  ]
- },
  "340": {
   "date": "2026-12-06",
   "image": "/pins/340.png",
@@ -537,6 +519,24 @@
    "PATTERN",
    "WOOL",
    "ROWS"
+  ]
+ },
+ "369": {
+  "date": "2027-01-04",
+  "image": "/pins/369.png",
+  "note": "Where the river knows your rhythm",
+  "subject": "Fishing",
+  "title": "The Fly Cast",
+  "url": null,
+  "words": [
+   "FISHING",
+   "RIVER",
+   "TROUT",
+   "CAST",
+   "FLIES",
+   "WATERS",
+   "REEL",
+   "CATCH"
   ]
  }
 }
