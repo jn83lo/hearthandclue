@@ -1,40 +1,4 @@
 {
- "340": {
-  "date": "2026-12-06",
-  "image": "/pins/340.png",
-  "note": "Line up the shot; the grass is perfect today",
-  "subject": "Golf",
-  "title": "The Fairway",
-  "url": "https://etsy.com/listing/4555025178",
-  "words": [
-   "FAIRWAY",
-   "PUTT",
-   "GOLF",
-   "GREEN",
-   "COURSE",
-   "DRIVE",
-   "BIRDIE",
-   "SWING"
-  ]
- },
- "341": {
-  "date": "2026-12-07",
-  "image": "/pins/341.png",
-  "note": "Where the needle goes, the thread follows",
-  "subject": "Quilting",
-  "title": "In the Loop",
-  "url": "https://etsy.com/listing/4554868140",
-  "words": [
-   "NEEDLE",
-   "FABRIC",
-   "THREADS",
-   "STITCHES",
-   "PATTERN",
-   "SQUARES",
-   "COLORS",
-   "DESIGN"
-  ]
- },
  "342": {
   "date": "2026-12-08",
   "image": "/pins/342.png",
@@ -537,6 +501,42 @@
    "WATERS",
    "REEL",
    "CATCH"
+  ]
+ },
+ "370": {
+  "date": "2027-01-05",
+  "image": "/pins/370.png",
+  "note": "Coffee cools slower when you're not in a hurry",
+  "subject": "Devotional",
+  "title": "Breakfast on the Porch",
+  "url": null,
+  "words": [
+   "PRAYER",
+   "FAITH",
+   "PEACE",
+   "GRACE",
+   "SPIRIT",
+   "SOUL",
+   "LOVE",
+   "HOPE"
+  ]
+ },
+ "371": {
+  "date": "2027-01-06",
+  "image": "/pins/371.png",
+  "note": "Every word carries someone else's world",
+  "subject": "Reading",
+  "title": "Pages Turned",
+  "url": null,
+  "words": [
+   "BOOKS",
+   "PAGES",
+   "STORIES",
+   "READING",
+   "FICTION",
+   "AUTHOR",
+   "PLOT",
+   "ADVENTURE"
   ]
  }
 }
