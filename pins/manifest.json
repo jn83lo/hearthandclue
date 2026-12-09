@@ -1,22 +1,4 @@
 {
- "342": {
-  "date": "2026-12-08",
-  "image": "/pins/342.png",
-  "note": "Wood speaks if you listen",
-  "subject": "Woodworking",
-  "title": "Sawdust and Light",
-  "url": "https://etsy.com/listing/4554679490",
-  "words": [
-   "HAMMER",
-   "WOOD",
-   "CHISEL",
-   "CRAFT",
-   "GRAIN",
-   "JOINTS",
-   "BUILD",
-   "FINISH"
-  ]
- },
  "343": {
   "date": "2026-12-09",
   "image": "/pins/343.png",
@@ -537,6 +519,24 @@
    "AUTHOR",
    "PLOT",
    "ADVENTURE"
+  ]
+ },
+ "372": {
+  "date": "2027-01-07",
+  "image": "/pins/372.png",
+  "note": "They live in the moment; we follow",
+  "subject": "Pets",
+  "title": "Paws and Prints",
+  "url": null,
+  "words": [
+   "ANIMALS",
+   "DOGS",
+   "CATS",
+   "PETS",
+   "FURRY",
+   "LOYAL",
+   "PAWS",
+   "CUDDLE"
   ]
  }
 }
