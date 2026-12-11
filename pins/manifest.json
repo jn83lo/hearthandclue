@@ -1,22 +1,4 @@
 {
- "344": {
-  "date": "2026-12-10",
-  "image": "/pins/344.png",
-  "note": "One loop builds on another",
-  "subject": "Knitting",
-  "title": "Stitches Across Time",
-  "url": null,
-  "words": [
-   "KNITTING",
-   "NEEDLES",
-   "YARN",
-   "STITCHES",
-   "LOOPS",
-   "PATTERN",
-   "WOOL",
-   "ROWS"
-  ]
- },
  "345": {
   "date": "2026-12-11",
   "image": "/pins/345.png",
@@ -537,6 +519,24 @@
    "DETECT",
    "TRUTH",
    "PUZZLE"
+  ]
+ },
+ "374": {
+  "date": "2027-01-09",
+  "image": "/pins/374.png",
+  "note": "Someone's secret, waiting to be found",
+  "subject": "Mystery #2",
+  "title": "The Lost Letter",
+  "url": null,
+  "words": [
+   "LETTER",
+   "MISSING",
+   "HIDDEN",
+   "SEARCH",
+   "SECRETS",
+   "FOUND",
+   "CLUE",
+   "DISCOVER"
   ]
  }
 }
