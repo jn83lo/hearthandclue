@@ -1,22 +1,4 @@
 {
- "345": {
-  "date": "2026-12-11",
-  "image": "/pins/345.png",
-  "note": "Where the river knows your rhythm",
-  "subject": "Fishing",
-  "title": "The Fly Cast",
-  "url": null,
-  "words": [
-   "FISHING",
-   "RIVER",
-   "TROUT",
-   "CAST",
-   "FLIES",
-   "WATERS",
-   "REEL",
-   "CATCH"
-  ]
- },
  "346": {
   "date": "2026-12-12",
   "image": "/pins/346.png",
@@ -537,6 +519,24 @@
    "FOUND",
    "CLUE",
    "DISCOVER"
+  ]
+ },
+ "375": {
+  "date": "2027-01-10",
+  "image": "/pins/375.png",
+  "note": "Four suspects, and one of them is lying",
+  "subject": "Murder Mystery",
+  "title": "The Missing Alibi",
+  "url": "https://etsy.com/listing/4587074636",
+  "words": [
+   "ALIBI",
+   "MOTIVE",
+   "SUSPECT",
+   "WITNESS",
+   "INSPECTOR",
+   "VERDICT",
+   "BUTLER",
+   "SLEUTH"
   ]
  }
 }
