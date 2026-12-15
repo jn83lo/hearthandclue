@@ -1,22 +1,4 @@
 {
- "348": {
-  "date": "2026-12-14",
-  "image": "/pins/348.png",
-  "note": "They live in the moment; we follow",
-  "subject": "Pets",
-  "title": "Paws and Prints",
-  "url": null,
-  "words": [
-   "ANIMALS",
-   "DOGS",
-   "CATS",
-   "PETS",
-   "FURRY",
-   "LOYAL",
-   "PAWS",
-   "CUDDLE"
-  ]
- },
  "349": {
   "date": "2026-12-15",
   "image": "/pins/349.png",
@@ -537,6 +519,24 @@
    "LEGACY",
    "OLD",
    "MEMORIES"
+  ]
+ },
+ "378": {
+  "date": "2027-01-13",
+  "image": "/pins/378.png",
+  "note": "Every journey starts with leaving",
+  "subject": "Travel",
+  "title": "On the Platform",
+  "url": null,
+  "words": [
+   "JOURNEY",
+   "ADVENTURE",
+   "EXPLORE",
+   "DISTANCE",
+   "PLACES",
+   "DISCOVER",
+   "TRAVEL",
+   "ESCAPE"
   ]
  }
 }
