@@ -1,22 +1,4 @@
 {
- "351": {
-  "date": "2026-12-17",
-  "image": "/pins/351.png",
-  "note": "Four suspects, and one of them is lying",
-  "subject": "Murder Mystery",
-  "title": "The Missing Alibi",
-  "url": "https://etsy.com/listing/4587074636",
-  "words": [
-   "ALIBI",
-   "MOTIVE",
-   "SUSPECT",
-   "WITNESS",
-   "INSPECTOR",
-   "VERDICT",
-   "BUTLER",
-   "SLEUTH"
-  ]
- },
  "352": {
   "date": "2026-12-18",
   "image": "/pins/352.png",
@@ -537,6 +519,24 @@
    "FAMILY",
    "CUDDLE",
    "PEACE"
+  ]
+ },
+ "381": {
+  "date": "2027-01-16",
+  "image": "/pins/381.png",
+  "note": "Treasures live second lives",
+  "subject": "Collecting",
+  "title": "The Auction Block",
+  "url": null,
+  "words": [
+   "TREASURES",
+   "ANTIQUES",
+   "VINTAGE",
+   "COLLECT",
+   "FINDS",
+   "VALUE",
+   "RARE",
+   "PRECIOUS"
   ]
  }
 }
